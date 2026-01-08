@@ -10,3 +10,7 @@
 <img src="https://i.imgur.com/VfaTTiu.png" width = "80%" height = "80%" alt="storyboard img">
 
 <h2>Final Video Link</h2>
+
+[<img src="https://i.imgur.com/tMIMdUS.png" width = "80%" height = "80%" alt="Final Video Thumbnail">](https://www.youtube.com/watch?v=tduZxvr5Tts)
+
+
